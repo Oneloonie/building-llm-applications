@@ -7,7 +7,7 @@ openai_api_key = os.getenv("OPENAI_API_KEY") #B
 
 def get_llm(): #C
     return ChatOpenAI(openai_api_key=openai_api_key,
-                 model_name="gpt-5-nano")
+                 model_name="gpt-4.1-mini")
 #A Load the environment variables from the .env file
 #B Get the OpenAI API key from the environment variables
 #C Instantiate and return the ChatOpenAI model
