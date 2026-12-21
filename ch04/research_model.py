@@ -23,7 +23,7 @@ MAX_RESULTS_PER_DOMAIN = 2
 MAX_SCRAPE_WORKERS = 5
 OUTPUT_REPORT_FILE = "research_report.md"
 
-question = "What can I see and do in the Spanish town of Astorga?"
+question = "why the insole in shoes are important?"
 
 def clean_url(url: str) -> str:
     """Remove common tracking parameters and fragments from URLs."""
