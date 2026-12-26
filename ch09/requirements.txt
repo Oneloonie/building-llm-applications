@@ -7,3 +7,4 @@ chromadb==1.3.0
 lxml==5.4.0
 html2text==2025.4.15
 lark==1.2.2
+angchain-text-splitters==1.0.0
